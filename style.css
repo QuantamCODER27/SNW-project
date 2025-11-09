@@ -1,0 +1,396 @@
+/* BookHub Library - Professional CSS Theme */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f9fa;
+    color: #2c3e50;
+    line-height: 1.6;
+}
+
+/* Typography */
+h1 {
+    font-size: 32px;
+    margin: 20px 0;
+    color: #1a472a;
+    font-weight: 700;
+}
+
+h2 {
+    font-size: 28px;
+    margin: 20px 0;
+    color: #2d5a3d;
+    border-bottom: 3px solid #8b4513;
+    padding-bottom: 10px;
+}
+
+h3 {
+    font-size: 22px;
+    margin: 15px 0;
+    color: #34495e;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.7;
+    margin: 10px 0;
+    color: #555;
+}
+
+a {
+    color: #8b4513;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+a:hover {
+    color: #d4a574;
+    text-decoration: underline;
+}
+
+/* Header Navigation - Rich Wood/Library Color */
+.header {
+    background: linear-gradient(135deg, #3e2723 0%, #5d4037 100%);
+    color: white;
+    padding: 20px 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+
+.header-content {
+    width: 90%;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.site-title {
+    font-size: 32px;
+    margin: 0 0 15px 0;
+    display: inline;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: #f5deb3;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.nav-menu {
+    margin: 0;
+    padding: 0;
+}
+
+.nav-menu a {
+    color: #f5deb3;
+    margin: 0 20px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.nav-menu a:hover {
+    color: #d4af37;
+    text-decoration: none;
+    transform: translateY(-2px);
+}
+
+.nav-link {
+    margin: 0 15px;
+    font-size: 16px;
+    display: inline;
+}
+
+/* Button Styling - Library Green */
+.button {
+    background: linear-gradient(135deg, #2d5a3d 0%, #3d7a4d 100%);
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+.button:hover {
+    background: linear-gradient(135deg, #1a472a 0%, #2d5a3d 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+}
+
+/* Welcome Section - Elegant Cream Background */
+.welcome-section {
+    background: linear-gradient(135deg, #f5deb3 0%, #ffe8cc 100%);
+    padding: 60px 0;
+    text-align: center;
+    border-bottom: 5px solid #8b4513;
+}
+
+.welcome-content {
+    width: 90%;
+    margin: 0 auto;
+}
+
+.welcome-section h2 {
+    color: #1a472a;
+    font-size: 38px;
+    border: none;
+}
+
+.welcome-section p {
+    color: #3e2723;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+/* Container */
+.container {
+    width: 90%;
+    margin: 0 auto;
+    padding: 20px;
+    max-width: 1200px;
+}
+
+/* Sections */
+.section {
+    padding: 40px 0;
+}
+
+/* Feature Box - Card Style */
+.feature-box {
+    background: white;
+    border-left: 6px solid #8b4513;
+    padding: 25px;
+    margin: 15px 0;
+    border-radius: 5px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+
+.feature-box:hover {
+    transform: translateX(5px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.feature-box h3 {
+    margin-top: 0;
+    color: #1a472a;
+    font-size: 20px;
+}
+
+/* Info Box */
+.info-box {
+    background: white;
+    border: 2px solid #d4a574;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 5px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.info-box h3 {
+    color: #2d5a3d;
+    margin-top: 0;
+}
+
+/* Book Box - Library Card Style */
+.book-box {
+    background: white;
+    border: 2px solid #d4a574;
+    padding: 20px;
+    margin: 15px;
+    width: 280px;
+    display: inline-block;
+    text-align: left;
+    vertical-align: top;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+
+.book-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    border-color: #8b4513;
+}
+
+.book-box h3 {
+    color: #1a472a;
+    margin-top: 0;
+    font-size: 18px;
+    border-bottom: 2px solid #d4a574;
+    padding-bottom: 10px;
+}
+
+.book-box p {
+    color: #555;
+    font-size: 15px;
+}
+
+/* Book Links */
+.book-link {
+    display: inline-block;
+    background: linear-gradient(135deg, #8b4513 0%, #a0522d 100%);
+    color: white;
+    padding: 8px 15px;
+    border-radius: 4px;
+    margin: 8px 8px 8px 0;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 13px;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.book-link:hover {
+    background: linear-gradient(135deg, #6b3410 0%, #8b4513 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Statistics Container */
+.stats-container {
+    text-align: center;
+    margin: 40px 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.stat-box {
+    background: white;
+    border: 3px solid #2d5a3d;
+    padding: 30px;
+    margin: 15px;
+    width: 200px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+
+.stat-box:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.stat-number {
+    font-size: 40px;
+    color: #8b4513;
+    font-weight: 800;
+}
+
+/* Contact Form */
+.contact-form {
+    max-width: 600px;
+    margin: 30px auto;
+    background: white;
+    padding: 30px;
+    border: 2px solid #d4a574;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.contact-form h3 {
+    color: #1a472a;
+    margin-top: 0;
+}
+
+.form-group {
+    margin: 20px 0;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #2d5a3d;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #d4a574;
+    border-radius: 4px;
+    font-size: 14px;
+    font-family: inherit;
+    transition: all 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #8b4513;
+    box-shadow: 0 0 5px rgba(139, 69, 19, 0.3);
+}
+
+.form-group textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+/* Footer */
+.footer {
+    background: linear-gradient(135deg, #3e2723 0%, #5d4037 100%);
+    color: #f5deb3;
+    padding: 40px 0;
+    text-align: center;
+    margin-top: 50px;
+    border-top: 5px solid #8b4513;
+}
+
+.footer p {
+    margin: 8px 0;
+    color: #f5deb3;
+}
+
+.footer a {
+    color: #d4af37;
+}
+
+/* Lists */
+ul, ol {
+    line-height: 2;
+    color: #555;
+}
+
+ul li, ol li {
+    margin: 10px 0;
+    color: #555;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .book-box {
+        width: 90%;
+        margin: 10px auto;
+    }
+
+    .stat-box {
+        width: 90%;
+        margin: 10px auto;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    .nav-menu a {
+        margin: 0 10px;
+        font-size: 14px;
+    }
+}
+
+/* Additional Styling */
+.section:nth-child(even) {
+    background-color: #fafbfc;
+}
